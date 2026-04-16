@@ -1,9 +1,29 @@
-# Bases de Datos 1
+# SQL Database Design and Queries
 
-Entrega final para la materia Bases de Datos 1, para la carrera de Analista en Tecnologías de la Información de la Universidad ORT, realizada en SQL Server. Incluye el diseño e implementación del modelo físico para una empresa turística. El trabajo se divide en:
+## Purpose
+Academic project developed to strengthen core database concepts and practical SQL skills.
 
-- DDL: creación completa del esquema (tablas, PK/FK, constraints, checks y reglas de integridad) para entidades como Pasajeros, Buses, Asientos, Terminales, Destinos y Pasajes.
-- DML: precarga integral de datos coherentes para todas las tablas, incluyendo más de 20 pasajeros, 50 terminales, 20 buses con generación de asientos, destinos y pasajes asociados.
-- Consultas: ejecución de queries solicitadas en la entrega, aplicando joins, filtros por fecha, agregaciones, agrupamientos y ranking de resultados.
+## Description
+This project focuses on the design and implementation of a relational database using SQL Server. It includes schema definition, data manipulation, and the development of complex queries based on real-world scenarios.
 
-El repositorio incluye los tres archivos: DDL, DML y consultas SQL.
+## Technologies
+- SQL Server
+
+## Features
+- Database schema creation using DDL statements
+- Data manipulation using DML operations
+- Complex queries with joins
+- Relational data modeling (ER to relational schema)
+- Basic data integrity considerations
+
+## Concepts Applied
+- Relational database design
+- Entity-Relationship modeling
+- Data normalization (basic level)
+- Query optimization fundamentals
+
+## Sample Queries
+Examples include:
+- Data retrieval using JOINs across multiple tables
+- Aggregations using GROUP BY
+- Conditional queries for reporting
